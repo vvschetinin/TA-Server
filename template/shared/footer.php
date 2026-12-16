@@ -77,6 +77,10 @@
 <?php require_once $root . '/template/forms/cookiebanner.php';?>
 <?php endif;?>
 
+<?php if (file_exists($root . "/interface/include/chatbot-widget.php")): ?>
+<?php require_once $root . '/interface/include/chatbot-widget.php';?>
+<?php endif;?>
+
 <script type="module" crossorigin src="/assets/scripts/main.js"></script>
 </body>
 </html>

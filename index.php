@@ -138,7 +138,7 @@
         </span>
       </section>
 
-      <section class="s-service-listing section--inner bg-dark">
+      <section class="s-service-listing section--inner pt-0--xl bg-dark">
         <div class="container--middle">
           <div class="row content-block element-animation-up">
             <div class="col-100 flex justify-center">
@@ -198,8 +198,7 @@
               </div>
               <!-- Блок кнопок -->
               <div class="button-wrap flex justify-center mt-2 mt-3--lg">
-                <button class="start-project-btn display-inline-block js-startproject" aria-haspopup="dialog"
-                  aria-controls="modal-form">Получить консультацию</button>
+                <button class="start-project-btn display-inline-block js-startproject" aria-haspopup="dialog" aria-controls="modal-form">Получить консультацию</button>
               </div>
             </div>
           </div>
@@ -213,10 +212,10 @@
               <h2 class="h2-title deco-line mb-1 mb-0--lg mt-05">Кто я и как работаю</h2>
             </div>
             <article class="col-100">
-              <h2 class="p-article mt-15">
+              <p class="p-article mt-15">
                 <span class="display-block"><?php echo $greeting; ?></span>
                 Меня зовут Владлен Щетинин.
-              </h2>
+              </p>
               <p>
                 Я веб-разработчик и специалист по цифровым инструментам для бизнеса. За годы практики прошёл путь от создания сайтов до разработки сервисов, которые
                 помогают компаниям понятнее коммуницировать с клиентами и автоматизировать рутинные процессы.
@@ -229,7 +228,7 @@
           </div>
           <div class="row mt-2 element-animation-up">
             <article class="col-100">
-              <h2 class="h2-title">Мой подход:</h2>
+              <h3 class="h2-title">Мой подход:</h3>
               <!-- Сократили список до самых убойных пунктов -->
               <ul class="competences-list mt-1 mb-2">
                 <li>Сначала задача бизнеса — потом инструмент</li>
@@ -237,26 +236,28 @@
                 <li>Качество и прозрачность на каждом этапе</li>
               </ul>
               <p>
-                Хотите узнать больше обо мне и принципах работы?
-                <a href="/about/" class="hover-link">Читать подробнее</a>.
+                <span class="display-inline-block pr-05">Хотите узнать больше обо мне и принципах работы?</span>
+                <a class="hover-link" href="/about/">Подробнее обо мне и принципах работы.</a>
               </p>
             </article>
-            <article class="telegram-info col-100 mt-2">
-              <h2 class="p-article mb-0">
-                <span class="font-middle display-block color-white pb-05">Хотите получать практические материалы по автоматизации и веб-решениям?</span>
-                В своем Telegram-канале разбираю, как с помощью ботов, лендингов, квизов и современных инструментов решать реальные задачи бизнеса: снижать нагрузку,
-                повышать понятность предложения и получать больше заявок.
-                <span class="display-block">
-                  <a
-                    class="display-inline-block mt-05"
-                    href="https://t.me/toolsaistack?utm_source=site&utm_medium=block&utm_campaign=main"
-                    target="_blank"
-                    rel="noopener">
-                    Подписаться на канал → t.me/toolsaistack
-                  </a>
-                </span>
-              </h2>
-            </article>
+
+            <div class="col-100 mt-2">
+              <article class="telegram-info">
+                <h2 class="p-article font-middle display-block color-white mb-05">Интересуют практические материалы по автоматизации и веб-решениям?</h2>
+                <p>
+                  В своем Telegram-канале разбираю, как с помощью ботов, лендингов, квизов и современных инструментов решать реальные задачи бизнеса: снижать нагрузку,
+                  повышать понятность предложения и получать больше заявок.
+                </p>
+                <a
+                  class="display-block mt-05"
+                  href="https://t.me/toolsaistack?utm_source=site&amp;utm_medium=block&amp;utm_campaign=main"
+                  rel="noopener noreferrer"
+                  target="_blank">
+                  Подписаться на канал → t.me/toolsaistack
+                </a>
+              </article>
+            </div>
+
             <div class="col-100 mt-2">
               <article>
                 <h2 class="p-article color-white font-middle mb-0">Готовы обсудить задачу?</h2>
